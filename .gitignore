@@ -1,0 +1,13 @@
+.env
+*.pyc
+__pycache__/
+.venv/
+node_modules/
+*.tar.gz
+*.sha256
+bid-state.json
+seen-jobs.json
+daily-spend.json
+scan-log.jsonl
+bid-monitor.log
+scan.log

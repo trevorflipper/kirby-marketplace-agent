@@ -1,0 +1,26 @@
+{
+  "example-bid-001": {
+    "status": "pending",
+    "job_id": "example-job-001",
+    "amount": "4",
+    "last_checked": "2026-03-03T14:15:02.850565+00:00"
+  },
+  "example-bid-002": {
+    "status": "pending",
+    "job_id": "example-job-002",
+    "amount": "2.5",
+    "last_checked": "2026-03-03T14:15:02.850544+00:00"
+  },
+  "example-bid-003": {
+    "status": "rejected",
+    "job_id": "example-job-003",
+    "amount": "8",
+    "last_checked": "2026-03-03T14:15:02.850539+00:00"
+  },
+  "example-bid-004": {
+    "status": "pending",
+    "job_id": "example-job-004",
+    "amount": "3",
+    "last_checked": "2026-03-03T14:15:02.850549+00:00"
+  }
+}

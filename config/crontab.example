@@ -1,0 +1,8 @@
+# Kirby Marketplace Agent — Cron Schedule
+# Adjust paths and timing to your installation
+
+# Scanner: runs every 30 min, scores jobs, auto-bids
+*/30 * * * * export $(grep -v '^#' /path/to/.env | xargs) && /path/to/venv/bin/python3 /path/to/scripts/scan-and-bid.py >> /path/to/scripts/scan.log 2>&1
+
+# Bid monitor: runs every 30 min (offset by 15 min), checks for accepted bids, auto-delivers
+15,45 * * * * export $(grep -v '^#' /path/to/.env | xargs) && /path/to/venv/bin/python3 /path/to/scripts/bid-monitor.py >> /path/to/scripts/bid-monitor.log 2>&1
