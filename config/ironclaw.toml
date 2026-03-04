@@ -4,6 +4,14 @@
 onboard_completed = true
 secrets_master_key_source = "env"
 
+[llm]
+provider = "anthropic"
+model = "claude-sonnet-4-20250514"
+timeout_secs = 120
+max_retries = 3
+retry_delay_secs = 5
+max_tokens = 4096
+
 [embeddings]
 enabled = false
 provider = "nearai"
